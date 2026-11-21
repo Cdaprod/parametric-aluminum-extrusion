@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cdaprod-parametric-aluminum-extrusion"
+version = "0.1.0"
+description = "Parametric aluminum extrusion, T-slot and mounting interface CAD library"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "David Cannan (Cdaprod)"}]
+keywords = ["cad", "cadquery", "extrusion", "2020", "4040", "t-slot", "3d-printing"]
+dependencies = ["cadquery>=2.4,<3", "numpy>=1.24", "shapely>=2.0", "trimesh>=4.0", "pillow>=10.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+viewer = ["plotly>=5.20"]
+
+[project.scripts]
+pae = "pae.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

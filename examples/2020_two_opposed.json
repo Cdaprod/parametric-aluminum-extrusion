@@ -1,0 +1,17 @@
+{
+  "profile_id": "2020-2O-custom",
+  "width_mm": 20,
+  "height_mm": 20,
+  "slots": [{"face": "+Y", "center_mm": 0}, {"face": "-Y", "center_mm": 0}],
+  "slot": {
+    "mouth_width_mm": 6.2,
+    "lip_depth_mm": 1.5,
+    "head_width_mm": 10.5,
+    "head_flat_end_mm": 3.5,
+    "inner_flat_width_mm": 5.0,
+    "depth_mm": 6.8,
+    "provenance": "unverified photo-derived V5 placeholder; replace with caliper measurements"
+  },
+  "core_bore_diameter_mm": 4.0,
+  "provenance": "2020 opposed-slot topology known; cavity and bore provisional"
+}

@@ -1,0 +1,27 @@
+name: Validate CAD library
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install library and CAD test dependencies
+        run: python -m pip install --upgrade pip && python -m pip install -e '.[dev]'
+      - name: Validate geometry and artifacts
+        run: python -m pytest
+      - name: Generate 2020 two-opposed-slot sample (STEP, STL, PNG)
+        run: pae build --profile 2020-2O --length 120 --no-viewer --out out/2020-2O
+      - name: Generate 4040 dual-slot-face sample (STEP, STL, PNG)
+        run: pae build --profile 4040-2F --length 120 --no-viewer --out out/4040-2F
+      - name: Upload reproducible geometry samples
+        uses: actions/upload-artifact@v4
+        with:
+          name: verified-parametric-extrusions
+          path: out/

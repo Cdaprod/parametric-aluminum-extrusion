@@ -1,0 +1,28 @@
+{
+  "release": "V001",
+  "version": "0.1.0",
+  "date": "2026-11-21",
+  "tests": "24 passed (pytest; local container)",
+  "editable_install": "PASS using locally available setuptools and --no-build-isolation; network install not tested",
+  "release_link_audit": "PASS (5 embedded Markdown preview images, 2 standalone viewers)",
+  "checks": [
+    "6 preset BREP validity/connected solid count",
+    "2020 opposed topology",
+    "4040 dual-face slot location",
+    "invalid dimensional configurations",
+    "JSON custom profile round-trip",
+    "mount collision checks across multiple faces",
+    "M5 stations/pitch/plate size",
+    "8-hole extended bracket",
+    "standalone key BREP validity",
+    "real STEP/STL export and preview PNG",
+    "embedded README images",
+    "offline viewer files"
+  ],
+  "build_outputs": [
+    "2020-2O",
+    "4040-2F"
+  ],
+  "physical_fit": "NOT VERIFIED",
+  "notes": "Geometry-derived CAD renders, not photography. T-slot dimensions and commercial T-nut envelopes provisional."
+}

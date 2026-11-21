@@ -1,0 +1,25 @@
+profile_id,feature,nominal_cad_mm,measured_mm,verification_status,required_action
+2020-2O,outer width,20,,NOMINAL,Caliper measure two axes
+2020-2O,outer height,20,,NOMINAL,Caliper measure two axes
+2020-2O,slot face layout,+Y and -Y,,USER_DESCRIBED,Photograph end section and verify
+2020-2O,slot mouth width,6.20,,ASSUMED_FROM_V5,Measure new actual rail
+2020-2O,slot undercut width,10.50,,ASSUMED_FROM_V5,Measure or fit coupon
+2020-2O,slot lip depth,1.50,,ASSUMED_FROM_V5,Measure or fit coupon
+2020-2O,slot cavity depth,6.80,,ASSUMED_FROM_V5,Measure or section scan
+2020-2O,central bore diameter,4.00,,OPTIONAL_NOMINAL,Measure or set 0 if absent
+2020-2O,mouth tongue width,5.84,,CAD_DERIVED,Print fit coupon then measure
+2020-2O,mouth tongue penetration,1.00,,CAD_DERIVED,Verify face bears flush
+2020-2O,M5 T-nut length,9.00,,PROTOTYPE_ENVELOPE,Measure actual commercial nut
+4040-2F,outer width,40,,NOMINAL,Caliper measurement
+4040-2F,outer height,40,,NOMINAL,Caliper measurement
+4040-2F,parallel slot center pitch,20,,PHOTO_DERIVED,Caliper check
+4040-2F,slot mouth width,6.20,,PHOTO_DERIVED,Measure
+4040-2F,slot undercut width,10.50,,PHOTO_DERIVED,Measure
+4040-2F,slot lip depth,1.50,,PHOTO_DERIVED,Measure
+4040-2F,M5 T-nut length,9.00,,PROTOTYPE_ENVELOPE,Measure actual nut
+all,M5 clearance hole diameter,5.40,,CAD_DEFINED,Check selected hardware
+all,M5 counterbore diameter,9.00,,CAD_DEFINED,Check screw head diameter
+all,M5 counterbore depth,3.00,,CAD_DEFINED,Check head fit and wall remaining
+all,print orientation,UNSET,,UNVERIFIED,Validate layer strength and fits
+all,fastener clamp torque,UNSET,,UNVERIFIED,Test on hardware without damage
+all,material/deflection rating,UNSET,,UNVERIFIED,Calculate/test under real loads
